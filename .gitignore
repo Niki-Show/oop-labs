@@ -1,0 +1,20 @@
+# Сборка и бинарные файлы
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.pch
+a.out
+
+# Папки Visual Studio / VS Code
+.vs/
+.vscode/
+x64/
+x86/
+Debug/
+Release/
+*.user
